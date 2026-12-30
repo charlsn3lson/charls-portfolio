@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101012">
+  <meta name="description" content="Charls Nelson, Python full stack developer. Selected work, experience and contact.">
+  <title>Charls Nelson — Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="sculpture.js" defer></script>
+  <script src="assistant.js" defer></script>
+  <script src="profiles.js" defer></script>
+  <script src="contact.js" defer></script>
+  <script src="orbit.js" defer></script>
+  <script src="studio.js" defer></script>
+  <script src="lab.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="nav-inner">
+      <a class="identity" href="#home">Charls Nelson</a>
+      <div class="nav-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15.3A8.5 8.5 0 0 1 8.7 4a8.5 8.5 0 1 0 11.3 11.3Z"/></svg>
+        </button>
+        <button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
+      </div>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#work">Work</a><a href="#creative-studio">Designs</a><a href="#experience">Experience</a><a href="#profiles">Profile &amp; CV</a><a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="overline">PORTFOLIO <span> / </span> 2026</p>
+        <h1>Charls Nelson<span>.</span></h1>
+        <p class="hero-role">Python Full Stack Developer</p>
+        <div class="text-explorer">
+          <span class="explorer-prefix">I work with</span>
+          <span class="rotating-word" id="rotating-word">Python</span>
+          <button class="explorer-next" type="button" aria-label="Show next technology">→</button>
+          <button class="explorer-pause" type="button" aria-label="Pause rotating text" aria-pressed="false">Ⅱ</button>
+        </div>
+        <div class="hero-actions"><a class="pill primary" href="#work">Explore work <span>↓</span></a><a class="pill secondary" href="#profiles">View profile &amp; CV <span>↗</span></a></div>
+      </div>
+      <div class="sculpture" data-model="python" aria-label="Interactive developer 3D models">
+        <canvas id="sculpture-canvas" tabindex="0" aria-label="Drag or use arrow keys to rotate the Python model"></canvas>
+        <svg class="python-fallback" viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="python-blue" x2="1" y2="1"><stop stop-color="#84c5f6"/><stop offset=".5" stop-color="#377eb6"/><stop offset="1" stop-color="#204b82"/></linearGradient>
+            <linearGradient id="python-yellow" x2="1" y2="1"><stop stop-color="#fff0a3"/><stop offset=".5" stop-color="#ffd343"/><stop offset="1" stop-color="#d79a24"/></linearGradient>
+            <path id="python-shape" d="M100 10 C132 10 148 17 148 39 L148 56 L97 56 C77 56 64 69 64 88 L64 122 L45 122 C26 122 17 108 17 85 C17 63 28 51 47 51 L104 51 L104 45 L60 45 L60 34 C60 17 74 10 100 10Z"/>
+          </defs>
+          <use href="#python-shape" fill="url(#python-blue)"/>
+          <use href="#python-shape" fill="url(#python-yellow)" transform="rotate(180 100 100)"/>
+          <circle cx="80" cy="28" r="5" fill="#e3f1ff"/><circle cx="120" cy="172" r="5" fill="#fff1ae"/>
+        </svg>
+        <div class="developer-scene" aria-hidden="true">
+          <div class="browser-model">
+            <div class="model-bar"><i></i><i></i><i></i><span>localhost:3000</span></div>
+            <div class="model-content"><div class="model-sidebar"><b></b><b></b><b></b></div><div class="model-code"><span>&lt;main&gt;</span><span>&nbsp; &lt;h1&gt;Hello, web!&lt;/h1&gt;</span><span>&nbsp; &lt;section /&gt;</span><span>&lt;/main&gt;</span></div></div>
+          </div>
+          <div class="server-token"><i></i><i></i><i></i></div>
+        </div>
+        <div class="halo"></div>
+        <svg viewBox="0 0 800 420" class="ribbon" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+              <stop offset="0" stop-color="#e8f6ff"/><stop offset=".12" stop-color="#a6c9ff"/><stop offset=".27" stop-color="#6a71d6"/><stop offset=".4" stop-color="#d9c5ff"/><stop offset=".55" stop-color="#fff1f6"/><stop offset=".69" stop-color="#a58ce0"/><stop offset=".84" stop-color="#5965b5"/><stop offset="1" stop-color="#d6efff"/>
+            </linearGradient>
+            <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+              <stop stop-color="#777ac8"/><stop offset=".3" stop-color="#f9f5ff"/><stop offset=".58" stop-color="#9b8bde"/><stop offset="1" stop-color="#d2e7ff"/>
+            </linearGradient>
+            <linearGradient id="inside" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#5665b4"/><stop offset=".35" stop-color="#8573c6"/><stop offset=".65" stop-color="#dfc9f4"/><stop offset="1" stop-color="#7789c9"/>
+            </linearGradient>
+            <filter id="shadow" x="-30%" y="-60%" width="160%" height="240%"><feGaussianBlur stdDeviation="13"/></filter>
+          </defs>
+          <ellipse cx="405" cy="369" rx="242" ry="16" fill="#6b64a7" opacity=".2" filter="url(#shadow)"/>
+          <path d="M165 246 C128 172 211 68 329 57 C465 44 620 101 654 199 C686 291 565 354 431 347 C320 341 207 322 165 246 Z M246 228 C277 278 367 294 445 289 C528 284 587 253 576 210 C562 154 441 113 339 125 C270 133 220 181 246 228 Z" fill="url(#metal)" fill-rule="evenodd" stroke="url(#edge)" stroke-width="3"/>
+          <path d="M246 228 C277 278 367 294 445 289 C528 284 587 253 576 210 C594 250 559 287 506 304 C419 334 290 303 246 228Z" fill="url(#inside)" opacity=".9"/>
+          <path d="M166 244 C206 318 322 340 431 347 C565 354 681 290 654 199" stroke="#f4eaff" stroke-width="3" fill="none" opacity=".8"/>
+          <path d="M191 162 C217 103 270 66 330 58 C441 47 565 85 621 150" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="sculpture-controls">
+        <div class="model-tabs" role="group" aria-label="Choose 3D model">
+          <button type="button" data-model="python" aria-pressed="true">Python</button>
+          <button type="button" data-model="web" aria-pressed="false">Web development</button>
+        </div>
+        <span class="drag-hint">Drag to rotate</span>
+        <button id="reset-sculpture" type="button">Reset view</button>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about"><span>↓</span></a>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="content">
+        <p class="section-label">01 / SELECTED WORK</p>
+        <h2 class="reveal">Projects.</h2>
+        <p class="section-intro reveal">A selection of my work across backend development, databases and responsive interfaces.</p>
+        <div class="project-list">
+          <article class="project reveal">
+            <div class="project-image dashboard" aria-hidden="true">
+              <div class="device"><div class="device-bar"><i></i><i></i><i></i></div><div class="device-body"><div class="device-side"></div><div class="device-screen"><b></b><div class="mini-panels"><i></i><i></i><i></i></div><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+            </div>
+            <div class="project-copy"><p class="section-label">01 / FULL STACK</p><h3>Full Stack Web Application</h3><p>A responsive Django application with authentication, form handling and database operations.</p><div class="project-tags"><span>Python</span><span>Django</span><span>REST API</span></div><button class="detail-button" data-project="0">View details <span>↗</span></button></div>
+          </article>
+          <article class="project reverse reveal">
+            <div class="project-image database" aria-hidden="true">
+              <svg viewBox="0 0 360 250" class="db-illustration">
+                <defs><linearGradient id="db" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5470cf"/><stop offset=".42" stop-color="#c2d5ff"/><stop offset=".72" stop-color="#91a8ee"/><stop offset="1" stop-color="#5269bc"/></linearGradient></defs>
+                <g fill="url(#db)" stroke="#7086d0" stroke-width="1.5">
+                  <path d="M105 140 V167 C105 196 255 196 255 167 V140Z"/><ellipse cx="180" cy="140" rx="75" ry="23" fill="#d5e1ff"/>
+                  <path d="M105 105 V132 C105 161 255 161 255 132 V105Z"/><ellipse cx="180" cy="105" rx="75" ry="23" fill="#d5e1ff"/>
+                  <path d="M105 70 V97 C105 126 255 126 255 97 V70Z"/><ellipse cx="180" cy="70" rx="75" ry="23" fill="#e4edff"/>
+                </g>
+              </svg>
+            </div>
+            <div class="project-copy"><p class="section-label">02 / DATABASE</p><h3>Database-Driven Application</h3><p>A PHP and MySQL application for managing records and processing forms.</p><div class="project-tags"><span>PHP</span><span>MySQL</span><span>CRUD</span></div><button class="detail-button" data-project="1">View details <span>↗</span></button></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-image frontend" aria-hidden="true">
+              <div class="front-window"><div class="front-top"></div><div class="front-content"><div class="front-lines"><i></i><i></i><i></i></div><div class="front-shape"></div></div></div>
+            </div>
+            <div class="project-copy"><p class="section-label">03 / FRONTEND</p><h3>Web Development Projects</h3><p>Responsive websites with interactive interfaces built using JavaScript, Angular and React.</p><div class="project-tags"><span>JavaScript</span><span>React</span><span>Angular</span></div><button class="detail-button" data-project="2">View details <span>↗</span></button></div>
+          </article>
+        </div>
+        <p class="caption">Project visuals are conceptual previews.</p>
+      </div>
+    </section>
+
+
+    <section class="about content section" id="about">
+      <p class="section-label">02 / ABOUT</p>
+      <h2 class="reveal">Engineering the full experience.</h2>
+      <div class="about-grid reveal">
+        <p class="large-copy">I build responsive web applications with Python, Django and modern frontend tools.</p>
+        <p>My experience spans REST APIs, database management and interface development. I enjoy turning practical requirements into clear, usable products.</p>
+      </div>
+      <div class="skills reveal" aria-label="Technical skills">
+        <span>Python</span><span>Django</span><span>REST APIs</span><span>JavaScript</span><span>React</span><span>Angular</span><span>MongoDB</span><span>MySQL</span>
+      </div>
+      <div class="skill-explorer reveal">
+        <div class="skill-orbit" aria-label="Interactive skill selector">
+          <div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div>
+          <div class="orbit-center" aria-hidden="true">&lt;/&gt;</div>
+          <button class="orbit-node" data-skill="python" aria-pressed="true">Python</button>
+          <button class="orbit-node" data-skill="django" aria-pressed="false">Django</button>
+          <button class="orbit-node" data-skill="react" aria-pressed="false">React</button>
+          <button class="orbit-node" data-skill="data" aria-pressed="false">Databases</button>
+        </div>
+        <div class="skill-description" aria-live="polite">
+          <p class="section-label">TECH EXPLORER</p>
+          <h3 id="skill-title">Python</h3>
+          <p id="skill-copy">Backend logic, application development and data processing.</p>
+          <button class="orbit-pause" type="button" aria-pressed="false">Pause orbit</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab content section" id="lab">
+      <p class="section-label">INTERACTIVE / CODE LAB</p>
+      <h2 class="reveal">Explore the stack.</h2>
+      <p class="section-intro">Choose a technology and run a small example in the browser.</p>
+      <div class="lab-window">
+        <div class="lab-toolbar">
+          <div class="lab-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="lab-tabs" role="group" aria-label="Code example">
+            <button type="button" data-lab="python" aria-pressed="true">Python</button>
+            <button type="button" data-lab="django" aria-pressed="false">Django</button>
+            <button type="button" data-lab="javascript" aria-pressed="false">JavaScript</button>
+          </div>
+        </div>
+        <div class="lab-body">
+          <div class="lab-editor"><p>EXAMPLE CODE</p><pre><code id="lab-code"></code></pre></div>
+          <div class="lab-output"><p>OUTPUT</p><pre id="lab-result" aria-live="polite">Press Run example to see the result.</pre></div>
+        </div>
+        <div class="lab-footer"><span id="lab-file">hello.py</span><button type="button" id="run-example">▶ &nbsp; Run example</button></div>
+      </div>
+    </section>
+    <section class="creative-studio section" id="creative-studio">
+      <div class="content">
+        <p class="section-label">CREATIVE STUDIO / POSTER DESIGN</p>
+        <h2 class="reveal">Design gallery.</h2>
+        <div class="creative-intro">
+          <div><p class="section-label">FREELANCE EXPERIENCE</p><h3>Freelance Graphic Designer</h3></div>
+          <p>I create promotional and cultural event posters, including designs for Independence Day, Christmas, Onam and Vishu.</p>
+        </div>
+        <div class="poster-grid">
+          <button class="poster-card" type="button" data-poster="0"><span class="poster-image"><img src="assets/posters/independence-day.jpg" alt="Independence Day poster with the Indian tricolour and historic architecture" loading="lazy"></span><span class="poster-caption"><strong>Independence Day</strong><small>Celebration poster</small><b aria-hidden="true">↗</b></span></button>
+          <button class="poster-card" type="button" data-poster="1"><span class="poster-image"><img src="assets/posters/christmas.jpg" alt="Christmas poster with festive lettering and a tree on a car" loading="lazy"></span><span class="poster-caption"><strong>Christmas</strong><small>Seasonal campaign</small><b aria-hidden="true">↗</b></span></button>
+          <button class="poster-card" type="button" data-poster="2"><span class="poster-image"><img src="assets/posters/onam.jpg" alt="Onam poster with Mahabali carrying a basket of flowers" loading="lazy"></span><span class="poster-caption"><strong>Onam</strong><small>Festival poster</small><b aria-hidden="true">↗</b></span></button>
+          <button class="poster-card" type="button" data-poster="3"><span class="poster-image"><img src="assets/posters/vishu.jpg" alt="Vishu poster with golden flowers and a child Krishna illustration" loading="lazy"></span><span class="poster-caption"><strong>Vishu</strong><small>Festival poster</small><b aria-hidden="true">↗</b></span></button>
+        </div>
+      </div>
+    </section>
+    <section class="experience content section" id="experience">
+      <p class="section-label">03 / BACKGROUND</p>
+      <h2 class="reveal">Experience &amp; Education.</h2>
+      <div class="timeline">
+        <article class="reveal"><span>INTERNSHIP · KOCHI</span><div><h3>Python Full Stack Developer Intern</h3><p>Quest Innovative Solutions Pvt. Ltd.</p><p>Developed responsive applications, integrated Django REST APIs and worked with MongoDB and MySQL.</p></div></article>
+        <article class="reveal"><span>2019 — 2022</span><div><h3>Bachelor Degree</h3><p>Jyothis College for Advanced Studies, Calicut University</p></div></article>
+        <article class="reveal"><span>2021 — 2022</span><div><h3>Diploma in Multimedia and Animation</h3><p>Smart Media College, Thrissur</p></div></article>
+        <article class="reveal"><span>2017 — 2019</span><div><h3>Higher Secondary Education</h3><p>V K Rajan Memorial Higher Secondary School, Kodungallur</p></div></article>
+      </div>
+    </section>
+    <section class="profile-section content section" id="profiles">
+      <p class="section-label">PROFILE / RESUME</p>
+      <h2 class="reveal">Profiles &amp; CV.</h2>
+      <div class="profile-grid">
+        <div class="profile-card">
+          <h3>Social profiles</h3>
+          <p>Connect with me and explore my developer profiles.</p>
+          <div class="social-links">
+            <a data-profile="linkedin" aria-disabled="true">LinkedIn <span>↗</span></a>
+            <a data-profile="github" aria-disabled="true">GitHub <span>↗</span></a>
+            <a data-profile="instagram" aria-disabled="true">Instagram <span>↗</span></a>
+          </div>
+        </div>
+        <div class="profile-card">
+          <h3>Curriculum vitae</h3>
+          <p>View or download my CV in PDF format.</p>
+          <div class="cv-actions">
+            <a class="pill secondary" href="Charls-Nelson-CV.pdf" target="_blank" rel="noopener">View CV <span>↗</span></a>
+            <a class="pill primary" href="Charls-Nelson-CV.pdf" download="Charls-Nelson-CV.pdf">Download CV <span>↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact section" id="contact">
+      <div class="content reveal contact-layout">
+        <div class="contact-copy">
+          <p class="section-label">04 / CONTACT</p><h2>Let’s connect.</h2>
+          <p>Have a project or opportunity in mind?</p>
+          <a class="pill primary" href="mailto:123charlsnelson@gmail.com">Email me <span>↗</span></a>
+          <div class="contact-info"><a href="mailto:123charlsnelson@gmail.com">123charlsnelson@gmail.com</a><a href="tel:+917736267883">+91 77362 67883</a><span>Kerala, India</span></div>
+        </div>
+        <form class="inquiry-form" id="inquiry-form">
+          <h3>Quick inquiry</h3>
+          <div class="inquiry-row">
+            <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          </div>
+          <label>Subject<input name="subject" maxlength="150" value="Portfolio inquiry" required></label>
+          <label>Message<textarea name="message" rows="3" maxlength="3000" required></textarea></label>
+          <button class="pill primary" type="submit">Prepare email <span>↗</span></button>
+          <p class="form-status" role="status">This opens your email app with the inquiry filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="content footer"><span>© <span id="year"></span> Charls Nelson</span><a href="#home">Back to top ↑</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-content"><button class="close" aria-label="Close details">×</button><p class="section-label">PROJECT DETAILS</p><h2 id="dialog-title"></h2><p id="dialog-copy"></p><div id="dialog-tags" class="skills"></div></div>
+  </dialog>
+  <dialog id="poster-dialog" aria-label="Poster viewer">
+    <div class="poster-viewer">
+      <button class="poster-close" type="button" aria-label="Close poster viewer">×</button>
+      <img id="poster-large" alt="">
+      <div class="poster-viewer-bar"><button class="poster-prev" type="button" aria-label="Previous poster">←</button><span id="poster-title"></span><button class="poster-next" type="button" aria-label="Next poster">→</button></div>
+      <p class="poster-description" id="poster-description"></p>
+    </div>
+  </dialog>
+  <div class="cursor-light" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <button class="bot-launcher" type="button" aria-label="Open Charls portfolio assistant" aria-expanded="false" aria-controls="portfolio-bot">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="5"/><path d="M12 6V3m-2 13h4M1 11v4m22-4v4"/><circle cx="8.5" cy="11.5" r="1"/><circle cx="15.5" cy="11.5" r="1"/></svg>
+    <span>Ask me</span>
+  </button>
+  <section class="bot-panel" id="portfolio-bot" aria-label="Portfolio assistant" hidden>
+    <div class="bot-header"><div><strong>Charls’ assistant</strong><small>Portfolio guide</small></div><button class="bot-close" type="button" aria-label="Close assistant">×</button></div>
+    <div class="bot-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="bot-suggestions" aria-label="Suggested questions">
+      <button type="button" data-question="What are your skills?">Skills</button>
+      <button type="button" data-question="Tell me about your projects">Projects</button>
+      <button type="button" data-question="What experience do you have?">Experience</button>
+      <button type="button" data-question="How can I contact you?">Contact</button>
+    </div>
+    <form class="bot-form"><label class="sr-only" for="bot-input">Ask about the portfolio</label><input id="bot-input" maxlength="250" placeholder="Ask about my portfolio…" autocomplete="off" required><button type="submit" aria-label="Send question">↑</button></form>
+    <p class="bot-note">Answers from this portfolio</p>
+  </section>
+</body>
+</html>
